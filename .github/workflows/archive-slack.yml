@@ -169,7 +169,7 @@ jobs:
         echo "⚠️  Password is NOT visible in logs for security"
         
     - name: Upload password-protected Slack archive
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v6
       if: always()
       with:
         name: slack-messages-protected-${{ github.run_number }}
@@ -260,7 +260,7 @@ jobs:
         EOF
         
     - name: Upload instructions
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v6
       if: always()
       with:
         name: download-instructions-${{ github.run_number }}
